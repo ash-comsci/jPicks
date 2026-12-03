@@ -4,7 +4,7 @@
 // Leave blank to keep the original email-free preview.
 const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwYZtglmo3VaQgAWFxeRHbQ42d_xUB0orTLlYRvsOuFmmHyqkN3a2FN7b8h-gUKV7KW/exec";
 const EMAIL_RECIPIENT = "scottyjamieson29@gmail.com";
-const WEEK = 11;
+const WEEK = 13;
 const YEAR = 2026;
 // Schedule transcribed from the supplied week6.pdf.
 const teams = {
